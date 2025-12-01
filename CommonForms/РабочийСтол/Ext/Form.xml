@@ -1,0 +1,320 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="BeforeClose">ПередЗакрытием</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="Справочники" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Справочники</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Справочники</v8:content>
+				</v8:item>
+			</ToolTip>
+			<ExtendedTooltip name="СправочникиРасширеннаяПодсказка" id="4"/>
+			<ChildItems>
+				<Button name="Контрагент" id="1">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.Контрагент</CommandName>
+					<ExtendedTooltip name="КонтрагентРасширеннаяПодсказка" id="2"/>
+				</Button>
+				<Button name="СтатьиЗатрат" id="5">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.СтатьиЗатрат</CommandName>
+					<ExtendedTooltip name="СтатьиЗатратРасширеннаяПодсказка" id="6"/>
+				</Button>
+				<Button name="Счета" id="7">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.Счета</CommandName>
+					<ExtendedTooltip name="СчетаРасширеннаяПодсказка" id="8"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Документы" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Документы</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Документы</v8:content>
+				</v8:item>
+			</ToolTip>
+			<ExtendedTooltip name="ДокументыРасширеннаяПодсказка" id="10"/>
+			<ChildItems>
+				<Button name="ПоступлениеДенежныхСредств" id="11">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.ПоступлениеДенежныхСредств</CommandName>
+					<ExtendedTooltip name="ПоступлениеДенежныхСредствРасширеннаяПодсказка" id="12"/>
+				</Button>
+				<Button name="ПеремещениеДенежныхСредств" id="13">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.ПеремещениеДенежныхСредств</CommandName>
+					<ExtendedTooltip name="ПеремещениеДенежныхСредствРасширеннаяПодсказка" id="14"/>
+				</Button>
+				<Button name="РасходДСДокумент" id="31">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.РасходДСДокумент</CommandName>
+					<ExtendedTooltip name="РасходДСДокументРасширеннаяПодсказка" id="32"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Отчёты" id="15">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отчёты</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отчёты</v8:content>
+				</v8:item>
+			</ToolTip>
+			<ExtendedTooltip name="ОтчётыРасширеннаяПодсказка" id="16"/>
+			<ChildItems>
+				<Button name="ПоступлениеДенег" id="17">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.ПоступлениеДенег</CommandName>
+					<ExtendedTooltip name="ПоступлениеДенегРасширеннаяПодсказка" id="18"/>
+				</Button>
+				<Button name="РасходДенежныхСредств" id="19">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.РасходДенежныхСредств</CommandName>
+					<ExtendedTooltip name="РасходДенежныхСредствРасширеннаяПодсказка" id="20"/>
+				</Button>
+				<Button name="ДвижениеПоСчетам" id="21">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.ДвижениеПоСчетам</CommandName>
+					<ExtendedTooltip name="ДвижениеПоСчетамРасширеннаяПодсказка" id="22"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="РегистрыНакопления" id="23">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Регистры накопления</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Регистры накопления</v8:content>
+				</v8:item>
+			</ToolTip>
+			<ExtendedTooltip name="РегистрыНакопленияРасширеннаяПодсказка" id="24"/>
+			<ChildItems>
+				<Button name="ОстаткиНаСчетах" id="25">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.ОстаткиНаСчетах</CommandName>
+					<ExtendedTooltip name="ОстаткиНаСчетахРасширеннаяПодсказка" id="26"/>
+				</Button>
+				<Button name="РасходДС" id="27">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.РасходДС</CommandName>
+					<ExtendedTooltip name="РасходДСРасширеннаяПодсказка" id="28"/>
+				</Button>
+				<Button name="ПоступлениеДС" id="29">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.ПоступлениеДС</CommandName>
+					<ExtendedTooltip name="ПоступлениеДСРасширеннаяПодсказка" id="30"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes/>
+	<Commands>
+		<Command name="Контрагент" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Контрагент</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Контрагент</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Контрагент</Action>
+		</Command>
+		<Command name="СтатьиЗатрат" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Статьи затрат</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Статьи затрат</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СтатьиЗатрат</Action>
+		</Command>
+		<Command name="Счета" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Счета</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Счета</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Счета</Action>
+		</Command>
+		<Command name="ПоступлениеДенежныхСредств" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Поступление денежных средств</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Поступление денежных средств</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПоступлениеДенежныхСредств</Action>
+		</Command>
+		<Command name="ПеремещениеДенежныхСредств" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Перемещение денежных средств</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Перемещение денежных средств</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПеремещениеДенежныхСредств</Action>
+		</Command>
+		<Command name="ПоступлениеДенег" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Поступление денег</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Поступление денег</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПоступлениеДенег</Action>
+		</Command>
+		<Command name="РасходДенежныхСредств" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Расход денежных средств</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Расход денежных средств</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>РасходДенежныхСредств</Action>
+		</Command>
+		<Command name="ДвижениеПоСчетам" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Движение по счетам</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Движение по счетам</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ДвижениеПоСчетам</Action>
+		</Command>
+		<Command name="ОстаткиНаСчетах" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Остатки на счетах</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Остатки на счетах</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОстаткиНаСчетах</Action>
+		</Command>
+		<Command name="РасходДС" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Расход ДС</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Расход ДС</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>РасходДС</Action>
+		</Command>
+		<Command name="ПоступлениеДС" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Поступление ДС</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Поступление ДС</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПоступлениеДС</Action>
+		</Command>
+		<Command name="РасходДСДокумент" id="12">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Расход ДСДокумент</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Расход ДСДокумент</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>РасходДСДокумент</Action>
+		</Command>
+	</Commands>
+</Form>
