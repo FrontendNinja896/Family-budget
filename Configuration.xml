@@ -246,6 +246,9 @@
 		<ChildObjects>
 			<Language>Русский</Language>
 			<Subsystem>СемейныйБюджет</Subsystem>
+			<Role>Администратор</Role>
+			<Role>Руководитель</Role>
+			<Role>Менеджер</Role>
 			<CommonForm>РабочийСтол</CommonForm>
 			<Catalog>Контрагенты</Catalog>
 			<Catalog>СтатьиЗатрат</Catalog>
